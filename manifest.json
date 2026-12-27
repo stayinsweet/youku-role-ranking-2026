@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T05:38:08+08:00",
+  "updated_at": "2026-12-28T05:48:08+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T05:48:08+08:00",
+      "previous_captured_at": "2026-12-28T05:38:08+08:00",
+      "image": "images/youku-role-ranking-20261228-054808.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-054808.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 10210210,
+          "increase": 18520,
+          "increase_text": "+18,520",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3301370,
+          "increase": 1370,
+          "increase_text": "+1,370",
+          "gap": 6908840,
+          "gap_text": "6,908,840"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2806110,
+          "increase": 2330,
+          "increase_text": "+2,330",
+          "gap": 495260,
+          "gap_text": "495,260"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2543820,
+          "increase": 2290,
+          "increase_text": "+2,290",
+          "gap": 262290,
+          "gap_text": "262,290"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2194230,
+          "increase": 2100,
+          "increase_text": "+2,100",
+          "gap": 349590,
+          "gap_text": "349,590"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1818080,
+          "increase": 1070,
+          "increase_text": "+1,070",
+          "gap": 376150,
+          "gap_text": "376,150"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T05:38:08+08:00",
       "previous_captured_at": "2026-12-28T05:28:09+08:00",
