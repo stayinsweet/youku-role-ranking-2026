@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 优酷热爱角色盛典投票榜前六名公开对照表，每 10 分钟自动归档更新。">
+  <title>2026 优酷热爱角色盛典 · 投票榜公开对照</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: linear-gradient(135deg, #1b0a14 0%, #2a0d1b 55%, #35101f 100%);
+      color: #fff3dd;
+      font-family: "Hiragino Sans GB", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; }
+    .accent { height: 6px; background: linear-gradient(90deg, #ffc857 0 31%, #ff6b68 31% 46%, #35bfae 46% 55%, #75243d 55% 100%); }
+    .wrap { width: min(1240px, 100%); margin: 0 auto; padding: 0 28px; }
+    .masthead { border-bottom: 1px solid rgba(255, 209, 102, 0.2); background: rgba(20, 6, 14, 0.32); }
+    .masthead .wrap { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 700; color: #ffd166; white-space: nowrap; }
+    .brand-mark { width: 8px; height: 24px; border-radius: 2px; background: #ff6b68; }
+    .live { display: inline-flex; align-items: center; gap: 9px; color: #d7b1ae; font-size: 15px; line-height: 24px; white-space: nowrap; }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #35bfae; box-shadow: 0 0 0 4px rgba(53, 191, 174, 0.12); }
+    main { padding-top: 42px; padding-bottom: 64px; }
+    .intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+    .eyebrow { margin: 0 0 6px; color: #ff918a; font-size: 15px; line-height: 24px; font-weight: 700; }
+    h1 { margin: 0; color: #fff4dc; font-size: 46px; line-height: 1.18; font-weight: 700; }
+    .subtitle { margin: 10px 0 0; color: #ffd166; font-size: 22px; line-height: 32px; font-weight: 600; }
+    .total { flex: none; text-align: right; color: #d7b1ae; font-size: 15px; line-height: 24px; }
+    .total strong { display: block; color: #ffd166; font-family: "DIN Alternate", "Avenir Next", sans-serif; font-size: 34px; line-height: 38px; }
+    .featured { margin: 0; border: 1px solid rgba(255, 209, 102, 0.24); border-radius: 8px; overflow: hidden; background: #150810; box-shadow: 0 24px 56px rgba(8, 2, 6, 0.34); }
+    .featured > a { display: block; background: #12070d; }
+    .featured img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; }
+    figcaption { display: flex; align-items: center; gap: 30px; padding: 18px 22px; background: rgba(255, 244, 220, 0.055); }
+    .time-pair { display: flex; flex-wrap: wrap; gap: 14px 30px; flex: 1; }
+    .time-item span { display: block; margin-bottom: 2px; color: #d9a5a4; font-size: 14px; line-height: 20px; }
+    .time-item strong { display: block; color: #ffd166; font-family: "DIN Alternate", "Avenir Next", sans-serif; font-size: 23px; line-height: 28px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .time-item.current strong { color: #fff3dd; }
+    .open { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 0 17px; border: 1px solid rgba(255, 209, 102, 0.48); border-radius: 6px; color: #ffd166; text-decoration: none; font-size: 15px; font-weight: 600; white-space: nowrap; }
+    .open:hover { background: rgba(255, 209, 102, 0.1); }
+    .archive { margin-top: 48px; }
+    .archive-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 13px; border-bottom: 1px solid rgba(255, 209, 102, 0.22); }
+    h2 { margin: 0; color: #fff4dc; font-size: 28px; line-height: 38px; }
+    .count { color: #d7b1ae; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 22px; }
+    .card { min-width: 0; border: 1px solid rgba(255, 209, 102, 0.18); border-radius: 8px; overflow: hidden; background: rgba(255, 244, 220, 0.05); }
+    .thumb { display: block; overflow: hidden; background: #12070d; aspect-ratio: 3 / 2; }
+    .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 180ms ease; }
+    .thumb:hover img { transform: scale(1.015); }
+    .card-body { padding: 17px 18px 18px; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 7px; }
+    .issue { color: #ff918a; font-size: 14px; line-height: 22px; font-weight: 700; }
+    .latest-tag { padding: 2px 9px; border-radius: 999px; background: #ffc857; color: #35101f; font-size: 13px; line-height: 20px; font-weight: 700; }
+    .card h3 { margin: 0; color: #fff3dd; font-size: 19px; line-height: 29px; font-weight: 650; }
+    .card p { margin: 5px 0 14px; color: #d2aaa8; font-size: 14px; line-height: 23px; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    .text-link { color: #ffd166; text-decoration: none; font-size: 14px; line-height: 24px; font-weight: 600; }
+    .text-link:hover { text-decoration: underline; }
+    footer { border-top: 1px solid rgba(255, 209, 102, 0.16); padding: 26px 0 34px; color: #c99d9f; font-size: 14px; line-height: 24px; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 18px 32px; flex-wrap: wrap; }
+    footer a { color: #e7bd85; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    :focus-visible { outline: 3px solid #62d8c9; outline-offset: 3px; }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .intro { align-items: flex-start; }
+      h1 { font-size: 38px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { padding: 0 16px; }
+      .masthead .wrap { min-height: 62px; }
+      .brand { font-size: 16px; }
+      .live { font-size: 13px; }
+      main { padding-top: 28px; padding-bottom: 44px; }
+      .intro { display: block; }
+      h1 { font-size: 30px; }
+      .subtitle { font-size: 18px; }
+      .total { margin-top: 15px; text-align: left; }
+      .total strong { display: inline; margin-left: 7px; font-size: 24px; }
+      figcaption { align-items: flex-start; flex-wrap: wrap; gap: 16px; padding: 16px; }
+      .time-pair { width: 100%; display: grid; grid-template-columns: 1fr; }
+      .time-item strong { font-size: 21px; }
+      .open { width: 100%; }
+      .archive { margin-top: 36px; }
+      h2 { font-size: 24px; }
+      .grid { gap: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="accent"></div>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="brand"><span class="brand-mark"></span><span>优酷活动页 · 投票榜单</span></div>
+      <div class="live"><span class="live-dot"></span><span>每 10 分钟更新</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="page-title">
+      <div class="intro">
+        <div>
+          <p class="eyebrow">公开对照表 · 自动归档</p>
+          <h1 id="page-title">2026 优酷热爱角色盛典</h1>
+          <p class="subtitle">投票榜前六名 · 票数、增幅与差距</p>
+        </div>
+        <div class="total">已归档期数<strong>2</strong></div>
+      </div>
+      <figure class="featured">
+        <a href="images/youku-role-ranking-20261227-234919.png" target="_blank" rel="noopener" aria-label="打开最新一期高清原图">
+          <img src="images/youku-role-ranking-20261227-234919.png" width="1800" height="1200" alt="最新一期投票榜前六名对照表，采集于 2026.12.27 23:49:19">
+        </a>
+        <figcaption>
+          <div class="time-pair">
+            <div class="time-item current"><span>本期采集</span><strong>2026.12.27 23:49:19</strong></div>
+            <div class="time-item"><span>上期采集</span><strong>2026.12.27 23:30:06</strong></div>
+          </div>
+          <a class="open" href="images/youku-role-ranking-20261227-234919.png" target="_blank" rel="noopener">打开高清原图</a>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="archive" aria-labelledby="archive-title">
+      <div class="archive-head">
+        <h2 id="archive-title">历史归档</h2>
+        <span class="count">共 2 期 · 最新在前</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <a class="thumb" href="images/youku-role-ranking-20261227-234919.png" target="_blank" rel="noopener" aria-label="查看第 2 期原图">
+            <img src="images/youku-role-ranking-20261227-234919.png" loading="lazy" decoding="async" width="1800" height="1200" alt="2026.12.27 23:49:19 采集的投票榜前六名对照表">
+          </a>
+          <div class="card-body">
+            <div class="card-top"><span class="issue">第 2 期</span><span class="latest-tag">最新</span></div>
+            <h3>本期采集 · 2026.12.27 23:49:19</h3>
+            <p>上期采集 2026.12.27 23:30:06</p>
+            <div class="card-links">
+              <a class="text-link" href="images/youku-role-ranking-20261227-234919.png" target="_blank" rel="noopener">查看 PNG 原图</a>
+              <a class="text-link" href="snapshots/youku-role-ranking-snapshot-20261227-234919.json" target="_blank" rel="noopener">查看快照数据</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="thumb" href="images/youku-role-ranking-20261227-233006.png" target="_blank" rel="noopener" aria-label="查看第 1 期原图">
+            <img src="images/youku-role-ranking-20261227-233006.png" loading="lazy" decoding="async" width="1800" height="1200" alt="2026.12.27 23:30:06 采集的投票榜前六名对照表">
+          </a>
+          <div class="card-body">
+            <div class="card-top"><span class="issue">第 1 期</span></div>
+            <h3>本期采集 · 2026.12.27 23:30:06</h3>
+            <p>首期基线，暂无更早快照</p>
+            <div class="card-links">
+              <a class="text-link" href="images/youku-role-ranking-20261227-233006.png" target="_blank" rel="noopener">查看 PNG 原图</a>
+              <a class="text-link" href="snapshots/youku-role-ranking-snapshot-20261227-233006.json" target="_blank" rel="noopener">查看快照数据</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>数据来源：优酷活动页「2026 优酷热爱角色盛典」公开投票榜单。增幅与差距按每期上一条归档快照计算。</div>
+      <div><a href="manifest.json">数据索引 JSON</a> · 图片为 1800 × 1200 PNG</div>
+    </div>
+  </footer>
+</body>
+</html>

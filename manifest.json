@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "title": "2026优酷热爱角色盛典",
+  "description": "投票榜前六名公开对照，按采集时间归档",
+  "updated_at": "2026-12-27T23:49:19+08:00",
+  "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
+  "entries": [
+    {
+      "captured_at": "2026-12-27T23:49:19+08:00",
+      "previous_captured_at": "2026-12-27T23:30:06+08:00",
+      "image": "images/youku-role-ranking-20261227-234919.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261227-234919.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 9113140,
+          "increase": 69890,
+          "increase_text": "+69,890",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3069630,
+          "increase": 35970,
+          "increase_text": "+35,970",
+          "gap": 6043510,
+          "gap_text": "6,043,510"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2369060,
+          "increase": 31390,
+          "increase_text": "+31,390",
+          "gap": 700570,
+          "gap_text": "700,570"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2280000,
+          "increase": 17500,
+          "increase_text": "+17,500",
+          "gap": 89060,
+          "gap_text": "89,060"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 1975120,
+          "increase": 11060,
+          "increase_text": "+11,060",
+          "gap": 304880,
+          "gap_text": "304,880"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1749850,
+          "increase": 8110,
+          "increase_text": "+8,110",
+          "gap": 225270,
+          "gap_text": "225,270"
+        }
+      ]
+    },
+    {
+      "captured_at": "2026-12-27T23:30:06+08:00",
+      "previous_captured_at": null,
+      "image": "images/youku-role-ranking-20261227-233006.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261227-233006.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 9043250,
+          "increase": null,
+          "increase_text": "—",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3033660,
+          "increase": null,
+          "increase_text": "—",
+          "gap": 6009590,
+          "gap_text": "6,009,590"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2337670,
+          "increase": null,
+          "increase_text": "—",
+          "gap": 695990,
+          "gap_text": "695,990"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2262500,
+          "increase": null,
+          "increase_text": "—",
+          "gap": 75170,
+          "gap_text": "75,170"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 1964060,
+          "increase": null,
+          "increase_text": "—",
+          "gap": 298440,
+          "gap_text": "298,440"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1741740,
+          "increase": null,
+          "increase_text": "—",
+          "gap": 222320,
+          "gap_text": "222,320"
+        }
+      ]
+    }
+  ]
+}
