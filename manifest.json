@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T03:08:09+08:00",
+  "updated_at": "2026-12-28T03:18:08+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T03:18:08+08:00",
+      "previous_captured_at": "2026-12-28T03:08:09+08:00",
+      "image": "images/youku-role-ranking-20261228-031808.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-031808.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 9996780,
+          "increase": 19880,
+          "increase_text": "+19,880",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3254690,
+          "increase": 5720,
+          "increase_text": "+5,720",
+          "gap": 6742090,
+          "gap_text": "6,742,090"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2748230,
+          "increase": 6260,
+          "increase_text": "+6,260",
+          "gap": 506460,
+          "gap_text": "506,460"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2504220,
+          "increase": 6070,
+          "increase_text": "+6,070",
+          "gap": 244010,
+          "gap_text": "244,010"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2167450,
+          "increase": 5910,
+          "increase_text": "+5,910",
+          "gap": 336770,
+          "gap_text": "336,770"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1812180,
+          "increase": 1350,
+          "increase_text": "+1,350",
+          "gap": 355270,
+          "gap_text": "355,270"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T03:08:09+08:00",
       "previous_captured_at": "2026-12-28T02:48:39+08:00",
