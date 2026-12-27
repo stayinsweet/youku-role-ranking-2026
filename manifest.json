@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T00:14:19+08:00",
+  "updated_at": "2026-12-28T00:27:33+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T00:27:33+08:00",
+      "previous_captured_at": "2026-12-28T00:14:19+08:00",
+      "image": "images/youku-role-ranking-20261228-002733.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-002733.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 9216590,
+          "increase": 26060,
+          "increase_text": "+26,060",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3103600,
+          "increase": 7800,
+          "increase_text": "+7,800",
+          "gap": 6112990,
+          "gap_text": "6,112,990"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2405080,
+          "increase": 8520,
+          "increase_text": "+8,520",
+          "gap": 698520,
+          "gap_text": "698,520"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2299540,
+          "increase": 3150,
+          "increase_text": "+3,150",
+          "gap": 105540,
+          "gap_text": "105,540"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 1989220,
+          "increase": 3270,
+          "increase_text": "+3,270",
+          "gap": 310320,
+          "gap_text": "310,320"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1759110,
+          "increase": 2230,
+          "increase_text": "+2,230",
+          "gap": 230110,
+          "gap_text": "230,110"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T00:14:19+08:00",
       "previous_captured_at": "2026-12-28T00:04:23+08:00",
