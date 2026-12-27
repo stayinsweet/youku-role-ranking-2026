@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T03:58:22+08:00",
+  "updated_at": "2026-12-28T04:08:08+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T04:08:08+08:00",
+      "previous_captured_at": "2026-12-28T03:58:22+08:00",
+      "image": "images/youku-role-ranking-20261228-040808.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-040808.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 10060140,
+          "increase": 8790,
+          "increase_text": "+8,790",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3275300,
+          "increase": 1710,
+          "increase_text": "+1,710",
+          "gap": 6784840,
+          "gap_text": "6,784,840"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2776230,
+          "increase": 3230,
+          "increase_text": "+3,230",
+          "gap": 499070,
+          "gap_text": "499,070"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2518060,
+          "increase": 3350,
+          "increase_text": "+3,350",
+          "gap": 258170,
+          "gap_text": "258,170"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2180240,
+          "increase": 1080,
+          "increase_text": "+1,080",
+          "gap": 337820,
+          "gap_text": "337,820"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1814440,
+          "increase": 230,
+          "increase_text": "+230",
+          "gap": 365800,
+          "gap_text": "365,800"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T03:58:22+08:00",
       "previous_captured_at": "2026-12-28T03:48:08+08:00",
