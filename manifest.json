@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T01:38:05+08:00",
+  "updated_at": "2026-12-28T01:48:02+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T01:48:02+08:00",
+      "previous_captured_at": "2026-12-28T01:38:05+08:00",
+      "image": "images/youku-role-ranking-20261228-014802.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-014802.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 9694090,
+          "increase": 47220,
+          "increase_text": "+47,220",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3196950,
+          "increase": 9890,
+          "increase_text": "+9,890",
+          "gap": 6497140,
+          "gap_text": "6,497,140"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2607540,
+          "increase": 25630,
+          "increase_text": "+25,630",
+          "gap": 589410,
+          "gap_text": "589,410"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2419800,
+          "increase": 9610,
+          "increase_text": "+9,610",
+          "gap": 187740,
+          "gap_text": "187,740"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2090260,
+          "increase": 13950,
+          "increase_text": "+13,950",
+          "gap": 329540,
+          "gap_text": "329,540"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1791810,
+          "increase": 4080,
+          "increase_text": "+4,080",
+          "gap": 298450,
+          "gap_text": "298,450"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T01:38:05+08:00",
       "previous_captured_at": "2026-12-28T01:32:20+08:00",
