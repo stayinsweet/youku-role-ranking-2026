@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T05:48:08+08:00",
+  "updated_at": "2026-12-28T05:58:08+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T05:58:08+08:00",
+      "previous_captured_at": "2026-12-28T05:48:08+08:00",
+      "image": "images/youku-role-ranking-20261228-055808.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-055808.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 10228540,
+          "increase": 18330,
+          "increase_text": "+18,330",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3304360,
+          "increase": 2990,
+          "increase_text": "+2,990",
+          "gap": 6924180,
+          "gap_text": "6,924,180"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2809380,
+          "increase": 3270,
+          "increase_text": "+3,270",
+          "gap": 494980,
+          "gap_text": "494,980"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2546210,
+          "increase": 2390,
+          "increase_text": "+2,390",
+          "gap": 263170,
+          "gap_text": "263,170"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2195440,
+          "increase": 1210,
+          "increase_text": "+1,210",
+          "gap": 350770,
+          "gap_text": "350,770"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1818310,
+          "increase": 230,
+          "increase_text": "+230",
+          "gap": 377130,
+          "gap_text": "377,130"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T05:48:08+08:00",
       "previous_captured_at": "2026-12-28T05:38:08+08:00",
