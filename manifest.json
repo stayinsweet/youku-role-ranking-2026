@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T06:28:09+08:00",
+  "updated_at": "2026-12-28T06:38:08+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T06:38:08+08:00",
+      "previous_captured_at": "2026-12-28T06:28:09+08:00",
+      "image": "images/youku-role-ranking-20261228-063808.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-063808.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 10354910,
+          "increase": 37740,
+          "increase_text": "+37,740",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3319430,
+          "increase": 2370,
+          "increase_text": "+2,370",
+          "gap": 7035480,
+          "gap_text": "7,035,480"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2834930,
+          "increase": 3040,
+          "increase_text": "+3,040",
+          "gap": 484500,
+          "gap_text": "484,500"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2562160,
+          "increase": 5960,
+          "increase_text": "+5,960",
+          "gap": 272770,
+          "gap_text": "272,770"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2198620,
+          "increase": 640,
+          "increase_text": "+640",
+          "gap": 363540,
+          "gap_text": "363,540"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1819990,
+          "increase": 660,
+          "increase_text": "+660",
+          "gap": 378630,
+          "gap_text": "378,630"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T06:28:09+08:00",
       "previous_captured_at": "2026-12-28T06:18:09+08:00",
