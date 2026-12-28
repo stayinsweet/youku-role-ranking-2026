@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T08:18:10+08:00",
+  "updated_at": "2026-12-28T08:28:10+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T08:28:10+08:00",
+      "previous_captured_at": "2026-12-28T08:18:10+08:00",
+      "image": "images/youku-role-ranking-20261228-082810.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-082810.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 11118090,
+          "increase": 99810,
+          "increase_text": "+99,810",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3396010,
+          "increase": 13330,
+          "increase_text": "+13,330",
+          "gap": 7722080,
+          "gap_text": "7,722,080"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 2995910,
+          "increase": 27750,
+          "increase_text": "+27,750",
+          "gap": 400100,
+          "gap_text": "400,100"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2652140,
+          "increase": 12840,
+          "increase_text": "+12,840",
+          "gap": 343770,
+          "gap_text": "343,770"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2269960,
+          "increase": 5420,
+          "increase_text": "+5,420",
+          "gap": 382180,
+          "gap_text": "382,180"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1842630,
+          "increase": 2770,
+          "increase_text": "+2,770",
+          "gap": 427330,
+          "gap_text": "427,330"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T08:18:10+08:00",
       "previous_captured_at": "2026-12-28T08:08:06+08:00",
