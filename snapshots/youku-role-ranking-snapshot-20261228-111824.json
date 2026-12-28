@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "activity": "2026优酷热爱角色盛典",
+  "source": {
+    "page_url": "https://o.youku.com/m/1byivnz544?unic_co=pha&hideNavigatorBar=true&unicLoading=null&shouldHideNavigationBar=1&isNeedBaseImage=1&from=search_big_banner&sharekey=5cf8fa71426472375ac0a55db7181d566&source=share&refer=5cf8fa71426472375ac0a55db7181d566",
+    "ranking_module": "投票榜单",
+    "access": "anonymous"
+  },
+  "captured_at": "2026-12-28T11:18:24+08:00",
+  "compared_with": "2026-12-28T11:08:25+08:00",
+  "rankings": [
+    {
+      "rank": 1,
+      "name": "展昭",
+      "votes": 13784020
+    },
+    {
+      "rank": 2,
+      "name": "吴老狗",
+      "votes": 3978660
+    },
+    {
+      "rank": 3,
+      "name": "叶信之",
+      "votes": 3832140
+    },
+    {
+      "rank": 4,
+      "name": "寄灵",
+      "votes": 2994740
+    },
+    {
+      "rank": 5,
+      "name": "霍仙姑",
+      "votes": 2577340
+    },
+    {
+      "rank": 6,
+      "name": "楚朝",
+      "votes": 2085670
+    }
+  ]
+}
