@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T09:38:19+08:00",
+  "updated_at": "2026-12-28T09:48:19+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T09:48:19+08:00",
+      "previous_captured_at": "2026-12-28T09:38:19+08:00",
+      "image": "images/youku-role-ranking-20261228-094819.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-094819.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 12276280,
+          "increase": 175410,
+          "increase_text": "+175,410",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3565620,
+          "increase": 30680,
+          "increase_text": "+30,680",
+          "gap": 8710660,
+          "gap_text": "8,710,660"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 3199250,
+          "increase": 24430,
+          "increase_text": "+24,430",
+          "gap": 366370,
+          "gap_text": "366,370"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2802260,
+          "increase": 16560,
+          "increase_text": "+16,560",
+          "gap": 396990,
+          "gap_text": "396,990"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2385490,
+          "increase": 19960,
+          "increase_text": "+19,960",
+          "gap": 416770,
+          "gap_text": "416,770"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1916180,
+          "increase": 13540,
+          "increase_text": "+13,540",
+          "gap": 469310,
+          "gap_text": "469,310"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T09:38:19+08:00",
       "previous_captured_at": "2026-12-28T09:31:40+08:00",
