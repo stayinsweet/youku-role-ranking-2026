@@ -2,9 +2,71 @@
   "schema_version": 1,
   "title": "2026优酷热爱角色盛典",
   "description": "投票榜前六名公开对照，按采集时间归档",
-  "updated_at": "2026-12-28T09:31:18+08:00",
+  "updated_at": "2026-12-28T09:31:40+08:00",
   "page_url": "https://stayinsweet.github.io/youku-role-ranking-2026/",
   "entries": [
+    {
+      "captured_at": "2026-12-28T09:31:40+08:00",
+      "previous_captured_at": "2026-12-28T09:31:18+08:00",
+      "image": "images/youku-role-ranking-20261228-093140.png",
+      "snapshot": "snapshots/youku-role-ranking-snapshot-20261228-093140.json",
+      "rankings": [
+        {
+          "rank": 1,
+          "name": "展昭",
+          "votes": 11983050,
+          "increase": 6430,
+          "increase_text": "+6,430",
+          "gap": null,
+          "gap_text": "—"
+        },
+        {
+          "rank": 2,
+          "name": "叶信之",
+          "votes": 3519150,
+          "increase": 840,
+          "increase_text": "+840",
+          "gap": 8463900,
+          "gap_text": "8,463,900"
+        },
+        {
+          "rank": 3,
+          "name": "吴老狗",
+          "votes": 3144180,
+          "increase": 1100,
+          "increase_text": "+1,100",
+          "gap": 374970,
+          "gap_text": "374,970"
+        },
+        {
+          "rank": 4,
+          "name": "寄灵",
+          "votes": 2774390,
+          "increase": 1000,
+          "increase_text": "+1,000",
+          "gap": 369790,
+          "gap_text": "369,790"
+        },
+        {
+          "rank": 5,
+          "name": "霍仙姑",
+          "votes": 2354180,
+          "increase": 480,
+          "increase_text": "+480",
+          "gap": 420210,
+          "gap_text": "420,210"
+        },
+        {
+          "rank": 6,
+          "name": "楚朝",
+          "votes": 1894290,
+          "increase": 310,
+          "increase_text": "+310",
+          "gap": 459890,
+          "gap_text": "459,890"
+        }
+      ]
+    },
     {
       "captured_at": "2026-12-28T09:31:18+08:00",
       "previous_captured_at": "2026-12-28T08:28:10+08:00",
